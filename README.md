@@ -2,6 +2,8 @@
 
 中文 | [English](README.en.md)
 
+> **状态：暂停使用。** 测试时，官方 Antigravity CLI（`agy`）登录触发了机器人验证。随后 DSH 调用 `agy models` 时，CLI 仍提示先登录，无法列出 Neon 等模型。桥接插件不会处理或绕过该验证。在官方 CLI 能正常登录、列出模型且桥接通过实测前，不建议安装或启用本插件。
+
 **这是界面桥，不是反向代理。** 它在 DeepSeek Harness（DSH）里为本机已登录的官方 Google Antigravity CLI（`agy`）提供会话界面，通过公开的 [Agent Client Protocol（ACP）](https://agentclientprotocol.com/) 与 `agy acp` 在本地通信。插件不读取、导出或转发 agy 的登录凭据，不提供独立 HTTP 或 OpenAI 兼容端口，也不把 agy 作为服务开放给其他程序或网络。
 
 用户自己的 agy 账号承担模型用量和额度；工具、工作区信任与原生权限由 agy 管理。DSH 提供会话界面、历史管理和审批入口。**本项目非官方，与 Google 无关联。** Antigravity、Gemini 等商标归各自所有者。请遵守 Antigravity 的服务条款。

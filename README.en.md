@@ -2,6 +2,8 @@
 
 [中文](README.md) | English
 
+> **Status: paused.** During testing, sign-in to the official Antigravity CLI (`agy`) encountered a bot-verification challenge. DSH then called `agy models`, but the CLI still requested sign-in and could not list models such as Neon. The bridge does not handle or bypass this verification. We do not recommend installing or enabling it until CLI sign-in, model listing, and the bridge have been verified end to end.
+
 **This is an interface bridge, not a reverse proxy.** It gives the signed-in official Google Antigravity CLI (`agy`) on your machine a conversation interface in DeepSeek Harness (DSH), talking to `agy acp` locally over the public [Agent Client Protocol (ACP)](https://agentclientprotocol.com/). The bridge does not read, export, or forward agy login credentials, open a separate HTTP or OpenAI-compatible port, or expose agy as a service to other programs or the network.
 
 Model usage and quota belong to your own agy account. agy manages its tools, workspace trust, and native permissions; DSH provides the interface, conversation management, and an approval surface. **This is an unofficial project and is not affiliated with Google.** Antigravity, Gemini, and other trademarks belong to their respective owners. Please follow Antigravity's terms of service.
